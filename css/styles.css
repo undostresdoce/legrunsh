@@ -1,0 +1,170 @@
+body {
+  margin: 0;
+  font-family: 'Quicksand', sans-serif;
+  background: url('../assets/img/bg.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #fff;
+  text-align: center;
+  transition: background-color 0.5s ease;
+}
+
+header {
+  padding: 2rem;
+  background-color: rgba(0, 0, 0, 0.6);
+  font-family: 'Mountains of Christmas', cursive;
+}
+
+h1, h2 {
+  color: #ffd700;
+  text-shadow: 2px 2px #b30000;
+}
+
+.calendar-section {
+  padding: 2rem;
+  background-color: rgba(255, 0, 0, 0.2);
+}
+
+.grinch-confirm {
+  margin: 2rem 0;
+}
+
+.grinch-button {
+  background-color: #006400;
+  color: #fff;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 0 10px #00ff00;
+  transition: transform 0.3s ease;
+}
+
+.grinch-button:hover {
+  transform: scale(1.1);
+  background-color: #00aa00;
+}
+
+.grinch-section {
+  display: none;
+  padding: 2rem;
+  background-color: rgba(0, 128, 0, 0.3);
+}
+
+.grinch-img {
+  width: 100px;
+  margin: 1rem auto;
+  display: block;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.card {
+  background-color: #b30000;
+  border-radius: 10px;
+  padding: 1rem;
+  cursor: pointer;
+  position: relative;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+  box-shadow: 0 0 10px #ffd700;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card.revealed {
+  background-color: #fff;
+  color: #b30000;
+}
+
+.card .day {
+  font-size: 2rem;
+}
+
+.card .message {
+  display: none;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+
+.card.revealed .message {
+  display: block;
+}
+
+.grinch-section .card {
+  background-color: #006400;
+  box-shadow: 0 0 10px #00ff00;
+}
+
+.grinch-section .card.revealed {
+  background-color: #fff;
+  color: #006400;
+}
+
+.button-container {
+  margin: 2rem 0;
+}
+
+.festive-button {
+  background-color: #ffd700;
+  color: #b30000;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 0 10px #fff;
+  transition: transform 0.3s ease;
+}
+
+.festive-button:hover {
+  transform: scale(1.1);
+  background-color: #fff;
+  color: #006400;
+}
+
+footer {
+  background-color: #b30000;
+  color: #fff;
+  padding: 2rem;
+  text-align: center;
+  font-family: 'Mountains of Christmas', cursive;
+  margin-top: 3rem;
+  box-shadow: 0 -5px 10px rgba(0, 0, 0, 0.3);
+}
+
+footer a {
+  color: #ffd700;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #fff;
+}
+
+footer .github-link {
+  display: inline-block;
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}

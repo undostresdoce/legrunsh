@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calendario de Adviento</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas&family=Quicksand&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <h1><i class="fas fa-gift"></i> Calendario de Adviento</h1>
+    <p>¡Haz clic cada día para ver el regalo que tenemos para ti!</p>
+  </header>
+
+  <main>
+    <div class="button-container">
+      <button id="revealAll" class="festive-button">
+        🔽 Revelar Todo
+      </button>
+    </div>
+
+    <section class="calendar-section">
+      <h2> Días festivos</h2>
+      <div class="card-grid" id="calendar"></div>
+    </section>
+
+    <div class="grinch-confirm">
+      <button id="grinchTrigger" class="grinch-button">
+        😈 ¿Eres un verdadero Grinch?
+      </button>
+    </div>
+
+    <section class="grinch-section">
+      <h2>😈 Zona Grinch</h2>
+      <p>No nos olvidamos de tí 😈</p>
+      <img src="assets/img/grinch.png" alt="Grinch" class="grinch-img" />
+      <div class="card-grid" id="grinch"></div>
+      <p id="grinchCount">Grinches detectados: 0</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>By Cvmi | LVNO </p>
+    <div class="github-link">
+      <i class="fab fa-github"></i>
+      <a href="https://github.com/undostresdoce" target="_blank" rel="noopener">Visita mi GitHub: undostresdoce</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
